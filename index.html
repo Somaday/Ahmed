@@ -1,0 +1,54 @@
+<!doctype html>
+
+<html>
+  <head>
+    <title>mahmoud</title>
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <div class="crad">
+      <div class="head">
+        <h1>cruds</h1>
+        <p>product management system</p>
+      </div>
+
+      <div class="Input">
+        <input type="text" id="title" placeholder="Title" />
+        <div class="price">
+          <input type="number" onkeyup="getTotal()" id="price" placeholder="Price" />
+          <input type="number" onkeyup="getTotal()" id="taxes" placeholder="Taxes" />
+          <input type="number" onkeyup="getTotal()" id="ads" placeholder="Ads" />
+          <input type="number" onkeyup="getTotal()" id="discount" placeholder="Discount" />
+          <small id="total">1</small>
+        </div>
+        <input type="number" id="Count" placeholder="Count" />
+        <input type="text" id="category" placeholder="Category" />
+        <button class="submit">Create</button>
+      </div>
+
+      <div class="output">
+ 
+        <div id="deleteAll"></div>
+
+        <table>
+          <th>id</th>
+          <th>title</th>
+          <th>price</th>
+          <th>taxes</th>
+          <th>ads</th>
+          <th>discount</th>
+          <th>total</th>
+          <th>category</th>
+          <th>update</th>
+          <th>delete</th>
+
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
